@@ -115,6 +115,24 @@ Each run reports construction time, the rotation breakdown, peak and search-phas
 Input files follow the standard **fvecs** / **ivecs** binary format. Distances are Euclidean (L2); on unit-normalized vectors this induces the same ranking as cosine similarity.
 
 
+## Datasets
+
+The nine datasets that was used in the paper are available here:
+
+**<https://drive.google.com/drive/folders/1IrksYXgpbf0tar4j0n66zm2o0zE-OG96?usp=sharing>**
+
+| Dataset | Type | Cardinality | `D` | Queries | `k` |
+|---|---|---|---|---|---|
+| Gist | Image | 1,000,000 | 960 | 1,000 | 100 |
+| Dbpedia-OpenAI | Text | 500,000 | 1,536 | 1,000 | 100 |
+| Simplewiki-OpenAI | Text | 260,372 | 3,072 | 1,000 | 100 |
+| Trevi | Image | 90,120 | 4,096 | 1,000 | 100 |
+| Ccnews-nomic | Text | 495,328 | 768 | 1,000 | 100 |
+| Agnews-mxbAI | Text | 769,382 | 1,024 | 1,000 | 100 |
+| Imagenet | Text-to-Image | 1,281,167 | 640 | 1,000 | 100 |
+| Fashion-MNIST | Image | 60,000 | 784 | 10,000 | 100 |
+| MNIST | Image | 69,000 | 784 | 200 | 100 |
+
 ## Reference
 
 If you use CRISP in your work, please cite:
