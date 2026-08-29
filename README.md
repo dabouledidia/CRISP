@@ -57,7 +57,7 @@ Everything CRISP needs for a normal run:
 | `--k-size` | Neighbours returned per query, `k`. |
 | `--data-dimensionality` | `D`. |
 | `--subspace-num` | Number of subspaces, `M`. |
-| `--subspace-dimensionality` | Dimensionality of each subspace, `m`. |
+| `--subspace-dimensionality` | Dimensionality of each subspace, `s`. |
 | `--kmeans-num-centroid` | Centroids per half-subspace, `C`. Each subspace holds `C²` cells. |
 | `--kmeans-num-iters` | k-means iterations during construction. |
 | `--collision-ratio` | `alpha`. Fraction of the dataset each subspace's traversal visits before stopping. |
@@ -110,6 +110,25 @@ The same index in Optimized Mode, without paying to rebuild it:
   --collision-ratio 0.01 --min-score-factor 0.35 \
   --mode 1
 ```
+
+
+## Reference
+
+If you use CRISP in your work, please cite:
+
+```bibtex
+@misc{dimitropoulos2026crispcorrelationresilientindexingsubspace,
+      title={CRISP: Correlation-Resilient Indexing via Subspace Partitioning},
+      author={Dimitris Dimitropoulos and Achilleas Michalopoulos and Dimitrios Tsitsigkos and Nikos Mamoulis},
+      year={2026},
+      eprint={2603.05180},
+      archivePrefix={arXiv},
+      primaryClass={cs.DB},
+      url={https://arxiv.org/abs/2603.05180},
+}
+```
+
+The paper is available at [arxiv.org/abs/2603.05180](https://arxiv.org/abs/2603.05180).
 
 Each run reports construction time, the rotation breakdown, peak and search-phase RSS, the index footprint, average query time, and Recall@k.
 
