@@ -110,6 +110,9 @@ The same index in Optimized Mode, without paying to rebuild it:
   --collision-ratio 0.01 --min-score-factor 0.35 \
   --mode 1
 ```
+Each run reports construction time, the rotation breakdown, peak and search-phase RSS, the index footprint, average query time, and Recall@k.
+
+Input files follow the standard **fvecs** / **ivecs** binary format. Distances are Euclidean (L2); on unit-normalized vectors this induces the same ranking as cosine similarity.
 
 
 ## Reference
@@ -129,7 +132,3 @@ If you use CRISP in your work, please cite:
 ```
 
 The paper is available at [arxiv.org/abs/2603.05180](https://arxiv.org/abs/2603.05180).
-
-Each run reports construction time, the rotation breakdown, peak and search-phase RSS, the index footprint, average query time, and Recall@k.
-
-Input files follow the standard **fvecs** / **ivecs** binary format. Distances are Euclidean (L2); on unit-normalized vectors this induces the same ranking as cosine similarity.
