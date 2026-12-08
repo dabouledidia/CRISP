@@ -118,8 +118,7 @@ Input files follow the standard **fvecs** / **ivecs** binary format. Distances a
 ## Datasets
 
 The nine datasets that was used in the paper are available here:
-
-**<https://drive.google.com/drive/folders/1IrksYXgpbf0tar4j0n66zm2o0zE-OG96?usp=sharing>**
+**<https://drive.google.com/drive/u/1/folders/1f76UCrU52N2wToGMFg9ir1MY8ZocrN34>**
 
 | Dataset | Type | Cardinality | `D` | Queries | `k` |
 |---|---|---|---|---|---|
